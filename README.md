@@ -7,7 +7,7 @@
 
 ## Research question
 
-Do people who prioritize political voice and freedom of speech hold more favorable attitudes toward immigration? The study draws on Ronald Inglehart's concept of postmaterialism to ask whether that relationship appears in both economic and sociocultural views. It argues that people who give greater weight to political voice and free expression may also place more value on cultural diversity and the rights of immigrants.
+A person can see immigration as enriching cultural life and still worry that it could increase unemployment. This study examines these two kinds of judgments using Ronald Inglehart's concept of postmaterialism, a value orientation that prioritizes goals such as political voice and freedom of expression. It asks whether postmaterialists view immigration's sociocultural consequences more favorably than materialists and whether this pattern extends to economic judgments. Both comparisons account for political ideology and perceived economic threat.
 
 ## Data and methods
 
